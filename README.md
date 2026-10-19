@@ -98,6 +98,6 @@ Reaction-Diffusion is open source at [GitHub](https://github.com/evoluteur/react
 
 Had fun browsing the app? [Buy me a coffee by becoming a sponsor](https://github.com/sponsors/evoluteur).
 
-You may also be interested in my other projects [Cymatics](https://github.com/evoluteur/cymatics) ([demo](https://evoluteur.github.io/cymatics/)), [Infinite-Coastlines](https://github.com/evoluteur/infinite-coastlines) ([demo](https://evoluteur.github.io/infinite-coastlines/)) and [Sunflower-Golden-Angle](https://github.com/evoluteur/sunflower-golden-angle) ([demo](https://evoluteur.github.io/sunflower-golden-angle/)).
+You may also be interested in my other projects [Cymatics](https://github.com/evoluteur/cymatics) ([demo](https://evoluteur.github.io/cymatics/)), [Infinite-Coastlines](https://github.com/evoluteur/infinite-coastlines) ([demo](https://evoluteur.github.io/infinite-coastlines/)) and [Sunflower-Golden-Angle](https://github.com/evoluteur/sunflower-golden-angle) ([demo](https://evoluteur.github.io/sunflower-golden-angle/)). See them all on [Generative Art](https://evoluteur.github.io/generative-art.html).
 
 Copyright (c) 2026 [Olivier Giulieri](https://evoluteur.github.io/).
